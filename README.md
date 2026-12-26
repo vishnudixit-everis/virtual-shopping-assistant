@@ -123,7 +123,7 @@ virtual-shopping-assistant/
 
 ```bash
 # Clone and configure
-git clone https://github.com/your-org/virtual-shopping-assistant.git
+git clone https://github.com/vishnudixit-everis/virtual-shopping-assistant.git
 cd virtual-shopping-assistant
 cp .env.example .env
 
